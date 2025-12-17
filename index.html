@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人作品集 - 摄影展示</title>
+    <!-- 引入外部样式表 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏部分 -->
+    <nav class="navbar">
+        <div class="container">
+            <!-- 网站Logo/标题 -->
+            <h1 class="logo">摄影作品集</h1>
+            <!-- 导航菜单 -->
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">首页</a></li>
+                <li><a href="#gallery" class="nav-link">作品展示</a></li>
+                <li><a href="#about" class="nav-link">关于我</a></li>
+                <li><a href="#contact" class="nav-link">联系方式</a></li>
+                <li><a href="login.html" class="login-btn">登录 / 注册</a></li>
+            </ul>
+            <!-- 移动端菜单按钮 -->
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域/首页横幅 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">捕捉瞬间之美</h2>
+            <p class="hero-subtitle">用镜头记录世界的精彩</p>
+            <!-- 主要行动按钮 -->
+            <a href="#gallery" class="btn-primary">查看作品</a>
+        </div>
+        <!-- 滚动指示器 -->
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- 作品展示区域 -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">精选作品</h2>
+            <p class="section-subtitle">探索我的摄影之旅</p>
+            
+            <!-- 分类过滤器 -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="nature">自然风光</button>
+                <button class="filter-btn" data-filter="portrait">人物写真</button>
+                <button class="filter-btn" data-filter="urban">城市街拍</button>
+            </div>
+
+            <!-- 作品网格布局 -->
+            <div class="gallery-grid">
+                <!-- 作品项1 - 自然风光 -->
+                <div class="gallery-item" data-category="nature">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/400/300?random=1" alt="山间日出">
+                        <!-- 图片悬停遮罩层 -->
+                        <div class="overlay">
+                            <h3>山间日出</h3>
+                            <p>清晨的第一缕阳光</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品项2 - 人物写真 -->
+                <div class="gallery-item" data-category="portrait">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/400/300?random=2" alt="街头肖像">
+                        <div class="overlay">
+                            <h3>街头肖像</h3>
+                            <p>捕捉真实的情感</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品项3 - 城市街拍 -->
+                <div class="gallery-item" data-category="urban">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/400/300?random=3" alt="都市夜景">
+                        <div class="overlay">
+                            <h3>都市夜景</h3>
+                            <p>霓虹灯下的城市</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品项4 - 自然风光 -->
+                <div class="gallery-item" data-category="nature">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/400/300?random=4" alt="森林迷雾">
+                        <div class="overlay">
+                            <h3>森林迷雾</h3>
+                            <p>神秘的雾气弥漫</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品项5 - 人物写真 -->
+                <div class="gallery-item" data-category="portrait">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/400/300?random=5" alt="自然光人像">
+                        <div class="overlay">
+                            <h3>自然光人像</h3>
+                            <p>柔和的光影效果</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 作品项6 - 城市街拍 -->
+                <div class="gallery-item" data-category="urban">
+                    <div class="image-wrapper">
+                        <img src="https://picsum.photos/400/300?random=6" alt="建筑艺术">
+                        <div class="overlay">
+                            <h3>建筑艺术</h3>
+                            <p>现代建筑之美</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我区域 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <!-- 个人照片占位符 -->
+                    <img src="https://picsum.photos/400/500?random=7" alt="摄影师">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">关于我</h2>
+                    <p>我是一名热爱摄影的创作者，专注于捕捉生活中的美好瞬间。从自然风光到人物肖像，每一次按下快门都是在讲述一个独特的故事。</p>
+                    <p>摄影对我来说不仅是一种艺术表达方式，更是一种记录生活、感悟世界的方式。我相信，好的照片能够跨越语言的界限，直击人心。</p>
+                    <!-- 技能标签 -->
+                    <div class="skills">
+                        <span class="skill-tag">风光摄影</span>
+                        <span class="skill-tag">人像摄影</span>
+                        <span class="skill-tag">后期制作</span>
+                        <span class="skill-tag">视觉设计</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式区域 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <p class="section-subtitle">让我们一起创作精彩作品</p>
+            
+            <!-- 联系表单 -->
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="您的姓名" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="您的邮箱" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="留言内容" required></textarea>
+                </div>
+                <button type="submit" class="btn-primary">发送消息</button>
+            </form>
+
+            <!-- 社交媒体链接 -->
+            <div class="social-links">
+                <a href="#" class="social-link">微信</a>
+                <a href="#" class="social-link">微博</a>
+                <a href="#" class="social-link">Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>&copy; 2024 摄影作品集. 版权所有.</p>
+    </footer>
+
+    <!-- 引入JavaScript文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
